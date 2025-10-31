@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌎 Smart English Trainer</title>
+  <link rel="stylesheet" href="styles.css"> <!-- CSS файлтай холбох -->
+</head>
+<body>
+
+  <div class="app">
+    <h1>🌎 Smart English Trainer</h1>
+
+    <div class="controls">
+      <button id="prevBtn">⬅️ Previous</button>
+      <button id="nextBtn">Next ➡️</button>
+    </div>
+
+    <div class="card">
+      <h2 id="word">Word</h2>
+      <p id="definition" class="definition">Definition goes here.</p>
+
+      <div class="translations">
+        <h3>🌐 Translations</h3>
+        <ul id="translationList">
+          <!-- Таны орчуулгууд энд орох болно -->
+        </ul>
+      </div>
+
+      <div class="rule-box">
+        <p id="rule">Grammar rule or explanation will appear here.</p>
+      </div>
+
+      <div class="sentence">
+        <b>Example:</b> <span id="sentence">Example sentence for the word</span>
+        <button id="speakSentence">🔊 Listen</button>
+      </div>
+
+      <div class="exercise">
+        <p><b>Translate into Mongolian:</b></p>
+        <textarea id="translation" placeholder="Орчуулгаа бич..." rows="3"></textarea>
+        <button id="checkBtn">Check</button>
+        <p id="feedback"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script> <!-- JavaScript файлтай холбох -->
+
+</body>
+</html>
